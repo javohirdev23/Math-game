@@ -1,4 +1,12 @@
+@font-face {
+  font-family: "Smeshariki";
+  src: url("/fonts/smeshariki.woff") format("woff");
+}
+
 * {
+  
+  font-family: "Smeshariki",Arial, Helvetica, sans-serif;
+  font-weight: 100 !important;
   margin: 0px;
   padding: 0px;
   box-sizing: border-box;
@@ -19,7 +27,7 @@ body {
   width: 100%;
   grid-template-rows: repeat(4, 1fr);
   grid-template-columns: repeat(4, 1fr);
-  max-width: 640px;
+  max-width: 480px;
 }
 
 #box span {
@@ -28,21 +36,43 @@ body {
   font-weight: bold;
   width: 100%;
   height: 100px;
-  border: 2px solid rgb(132, 130, 130);
+  border: 1px solid rgb(170, 167, 167);
   display: flex;
   justify-content: center;
   align-items: center;
   transition: transform 0.2s linear;
+  max-width: 120px;
 }
 
 #box span:hover {
   transform: scale(1.1);
+  border: none;
+}
 
+#box span:nth-child(1),
+#box span:nth-child(3),
+#box span:nth-child(6),
+#box span:nth-child(8),
+#box span:nth-child(9),
+#box span:nth-child(11),
+#box span:nth-child(14),
+#box span:nth-child(16) {
+  background-color: rgb(225, 225, 60);
+}
+#box span:nth-child(2),
+#box span:nth-child(4),
+#box span:nth-child(5),
+#box span:nth-child(7),
+#box span:nth-child(10),
+#box span:nth-child(12),
+#box span:nth-child(13),
+#box span:nth-child(15) {
+  background-color: #6bb2f0;
 }
 
 .math {
   display: flex;
-  max-width: 660px;
+  max-width: 580px;
   width: 100%;
   min-height: 160px;
   border-radius: 20px;
@@ -54,4 +84,25 @@ body {
   font-size: 60px;
   font-family: sans-serif;
   letter-spacing: 8px;
+}
+
+.score_box {
+display: flex;
+justify-content:space-around;
+width: 100%;
+max-width: 600px;
+position: relative;
+margin-top: -50px;
+}
+
+.score_box div {
+  min-width: 120px;
+  min-height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2px;
+  background-color: rgb(218, 112, 129);
+  color: #f7ec09;
+  border-radius: 12px;
 }

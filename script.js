@@ -1,4 +1,4 @@
-import { elExample,elBox } from "./elements.mjs";
+import { elExample, elBox } from "./elements.mjs";
 
 function random(point = 1) {
   return Math.trunc(Math.random() * point);
@@ -14,12 +14,11 @@ function results(result) {
     }
     arr.push(random(100));
   }
-  
+
   const randomIndex = random(arr.length);
   arr[randomIndex] = result;
   return arr;
 }
-
 
 function changeAction() {
   const mathSign = ["+", "-", "*", "/"];
@@ -42,17 +41,17 @@ function changeAction() {
 
 const { display, result } = changeAction();
 elExample.innerText = display;
-
+elBox.innerHTML = null;
 function ui(result) {
   let resArr = results(result);
   console.log(resArr);
-  resArr.forEach(element => {
-    const span=document.createElement("span")
-    span.innerText=element
-    elBox.appendChild(span)
-    
+  resArr.forEach((element) => {
+    const span = document.createElement("span");
+    span.innerText = element;
+    elBox.appendChild(span);
   });
-  
 }
 
 ui(result);
+
+
